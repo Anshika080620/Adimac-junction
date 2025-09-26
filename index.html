@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adimac Junction</title>
+  <link rel="icon" type="image/x-icon" href="assest/favicon.ico">
+  <link rel="stylesheet" href="assest/style.css" />
+  <script src="https://kit.fontawesome.com/8cc8a1dcba.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+  <!-- Top Contact Bar -->
+  <div class="top-bar">
+    <div><i class="fa-solid fa-location-dot"></i> <a
+        href="https://www.google.com/maps/place//@27.1839025,77.973104,17z/data=!4m6!1m5!3m4!2zMjfCsDExJzAyLjEiTiA3N8KwNTgnMjMuMiJF!8m2!3d27.1839025!4d77.973104?entry=ttu&g_ep=EgoyMDI1MDcyMi4wIKXMDSoASAFQAw%3D%3D"
+        target="_blank">Bodla,Agra</a></div>
+    <div><i class="fa-solid fa-envelope"></i> <a href="mailto:adimacjunction.official"
+        target="_blank">adimacjunction.official</a>
+    </div>
+    <div><i class="fa-solid fa-phone-volume"></i> <a href="tel:+91 73519 15375
+">+91 73519 15375
+      </a></div>
+  </div>
+
+  <!-- Main Navbar -->
+  <header class="main-navbar" id="navbar">
+    <div class="logo">
+      <img src="assest/logo.png" alt="Logo" />
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#why">Why Us?</a></li>
+        <li><a href="#service">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="chat-toggle-btn">
+      <button onclick="toggleChatbox()">Chat with us <i class="fa-solid fa-comments"></i></button>
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </header>
+
+  <!-- Chat Box -->
+  <div class="chatbox-container" id="chatbox">
+    <div class="chatbox-header">
+      <span>AI Assistant</span>
+      <span class="close-chat" onclick="toggleChatbox()">×</span>
+    </div>
+    <div class="chatbox-body">
+      <p>Hello! How can I assist you today?</p>
+      <div class="chat-reply">[This is a demo chat box]</div>
+    </div>
+    <div class="chatbox-input">
+      <input type="text" placeholder="Type your message..." />
+      <button>Send</button>
+    </div>
+  </div>
+
+  <!-- ----------==========SLIDER------------============================== -->
+
+  <section class="hero-slider">
+    <div class="slider-wrapper">
+      <div class="slides-track">
+        <div class="slide" style="background-image: url('assest/bg.webp')">
+          <div class="overlay"></div>
+          <div class="slide-content">
+            <h2>Career Junction</h2>
+            <p>"Your Pathway to Success Starts Here"</p>
+          </div>
+        </div>
+        <div class="slide" style="background-image: url('assest/banner2.jpeg')">
+          <div class="overlay"></div>
+          <div class="slide-content">
+            <h2>Admission Junction</h2>
+            <p>"Your Gateway to Bright Futures"</p>
+          </div>
+        </div>
+        <div class="slide" style="background-image: url('assest/banner3.jpg')">
+          <div class="overlay"></div>
+          <div class="slide-content">
+            <h2>Academic junction</h2>
+            <p>"Shaping Minds, Building Futures"</p>
+          </div>
+        </div>
+        <div class="slide" style="background-image: url('assest/banner4.jpg')">
+          <div class="overlay"></div>
+          <div class="slide-content">
+            <h2>Training & Placement Junction</h2>
+            <p>"Bridging Skills with Opportunities"</p>
+          </div>
+        </div>
+        <div class="slide" style="background-image: url('assest/banner5.jpg')">
+          <div class="overlay"></div>
+          <div class="slide-content">
+            <h2>School Management Junctions</h2>
+            <p>"Where Education Meets Innovation"</p>
+          </div>
+        </div>
+      </div>
+      <button class="nav prev">&#10094;</button>
+      <button class="nav next">&#10095;</button>
+    </div>
+  </section>
+  <section class="about-section" id="about">
+    <div class="about-header">
+      <h2>About Adimac Junction</h2>
+      <p>Your Trusted Partner in Career Counselling & Growth</p>
+    </div>
+
+    <div class="about-content">
+      <p>
+        Founded with a vision to guide students toward brighter futures, Adimac Junction is the result of deep-rooted
+        dedication and experience in educational counselling. Our aim is to provide personalized guidance, helping
+        individuals discover the best academic and career opportunities.
+      </p>
+    </div>
+
+    <div class="founders">
+      <!-- Founder 1: Father -->
+      <div class="founder-card">
+        <img src="assest/Shri Veerpal Singh(PAPA JI).png" alt="Founder - Father">
+        <h3>Late. Shri Veerpal Singh ji</h3>
+        <p>Founder & Senior Mentor<br>With 11+ years of experience in mentoring youth and building careers.</p>
+      </div>
+
+      <!-- Founder 2: Yourself -->
+      <div class="founder-card">
+        <img src="assest/devendraa sir.jpg" alt="Founder - Devendraa">
+        <h3>Devendraa Singh</h3>
+        <p>Founder & CEO<br>Dedicated to empowering students through expert guidance and counseling.</p>
+      </div>
+    </div>
+  </section>
+  <section class="why-choose-us" id="why">
+    <h2>Why Choose Us</h2>
+    <p>We take pride in delivering the best services to our clients with consistent performance and professionalism.</p>
+    <div class="stats">
+      <div class="stat-box">
+        <div class="stat-number" data-target="100">0</div>
+        <div class="stat-label">Happy Clients</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number" data-target="11">0</div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number" data-target="99">0</div>
+        <div class="stat-label">% Satisfaction</div>
+      </div>
+    </div>
+  </section>
+<!-- --------------==============Our Services------------------======================---------------------=========== -->
+
+<section class="about-services" id="service">
+  <!-- Service 1 -->
+   <h2 class="section-title">Our Services</h2>
+  <div class="service">
+    <h3>Career Guidance</h3>
+    <p>We help students and professionals choose the right career path according to their interests, skills, and market demand.</p>
+    <div class="more-content" id="more-career" aria-hidden="true">
+      <p>Our experts provide personality assessments, one-on-one counselling, and customized career planning. We also guide in course selection, resume review, and interview preparation.</p>
+    </div>
+    <button class="toggle-btn" data-target="more-career" aria-expanded="false">More</button>
+  </div>
+
+  <!-- Service 2 -->
+  <div class="service">
+    <h3>Admission Junction</h3>
+    <p>We support you throughout the admission process including applications, documentation, and course/college selection.</p>
+    <div class="more-content" id="more-admission" aria-hidden="true">
+      <p>Our team helps with deadlines, form filling, required documents, scholarships, and communication with institutions to make admissions stress-free.</p>
+    </div>
+    <button class="toggle-btn" data-target="more-admission" aria-expanded="false">More</button>
+  </div>
+
+  <!-- Service 3 -->
+  <div class="service">
+    <h3>Academic Junction</h3>
+    <p>We provide tutoring and academic support to help students perform better in subjects, assignments, and exams.</p>
+    <div class="more-content" id="more-academic" aria-hidden="true">
+      <p>Our services include one-on-one sessions, study material, exam preparation, and personalized study plans tailored to each student's learning speed.</p>
+    </div>
+    <button class="toggle-btn" data-target="more-academic" aria-expanded="false">More</button>
+  </div>
+
+  <!-- Service 4 -->
+  <div class="service">
+    <h3>Training & Placement Junction</h3>
+    <p>We provide practical training and placement support to prepare candidates for the job market.</p>
+    <div class="more-content" id="more-training" aria-hidden="true">
+      <p>Our programs include industry-relevant training modules, resume workshops, mock interviews, and employer connections to ensure students become job-ready.</p>
+    </div>
+    <button class="toggle-btn" data-target="more-training" aria-expanded="false">More</button>
+  </div>
+
+  <!-- Service 5 -->
+  <div class="service">
+    <h3>School Management Junction</h3>
+    <p>We assist schools with administration, curriculum planning, and operational management.</p>
+    <div class="more-content" id="more-school" aria-hidden="true">
+      <p>Our services cover staff training, student information systems, academic scheduling, and effective parent communication to streamline school operations.</p>
+    </div>
+    <button class="toggle-btn" data-target="more-school" aria-expanded="false">More</button>
+  </div>
+</section>
+
+<!-- -------------=========================------------------==========Footer--------------=================-------------------============ -->
+  <footer>
+    <div class="footer-content" id="contact">
+      <div class="footer-section">
+        <h4>Location</h4>
+        <p>11, Maruti Estate Rd, Hanuman Nagar, Bodla, Agra, Uttar Pradesh 282007</p>
+      </div>
+      <div class="footer-section">
+        <h4>Call us</h4>
+        <p><a href="tel:+91 73519 15375">+91 73519 15375</a></p>
+      </div>
+      <div class="footer-section">
+        <h4>Mail us</h4>
+        <p><a href="mailto:info@adimacjunction.in">adimacjunction@gmail.com</a></p>
+      </div>
+      <div class="footer-section logo-area">
+        <img src="assest/logo.png" alt="Adimac Logo" />
+        <p>Adimac Junction is committed to educational excellence and student success since 2014.</p>
+        <div class="social-icons">
+          <a href="#https://www.facebook.com/share/16EqwmgXt7/" target="_blank"><i class="fab fa-facebook-square"></i></a>
+          <a href="#https://www.instagram.com/adimacjunction_?igsh=eGJsYm1xMXk1d2R2" target="_blank"><i class="fab fa-instagram-square"></i></a>
+          <a href="#"><i class="fab fa-whatsapp-square"></i></a>
+          <a href="#https://youtube.com/@adimacjunction?si=v0qVRD26JTS63fEV"><i class="fab fa-youtube-square" target="_blank"></i></a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#why">Why us?</a></li>
+          <li><a href="#service">Services</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      Designed and Developed By: Adimac Junction pvt ltd
+    </div>
+  </footer>
+
+
+  <script src="assest/script.js"></script>
+</body>
+
+</html>
